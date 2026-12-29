@@ -1,0 +1,5 @@
+Backend engineer, payments platform.
+You will write python services and own the postgres schema.
+Our stack: python, postgres, kubernetes, docker.
+Kubernetes in production and docker images are expected.
+Terraform for infrastructure; terraform modules preferred.
