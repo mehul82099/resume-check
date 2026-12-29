@@ -1,0 +1,17 @@
+Priya Nair
+priya.nair@example.com
++91 98765 43210
+
+Summary
+Backend engineer, five years on payments systems.
+
+Experience
+2021 - now | Senior engineer | Acme | Bangalore
+• Built the settlement service
+• Cut reconciliation time by 40 percent
+
+Education
+B.E. Computer Science, 2019
+
+Skills
+python   postgres   docker   kubernetes
